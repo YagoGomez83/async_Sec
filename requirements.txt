@@ -5,7 +5,7 @@ redis==5.0.3
 pydantic-settings==2.2.1
 SQLAlchemy>=2.0.36
 psycopg[binary]
-structlog>=24.1.0
+structlog>=25.5.0
 alembic==1.13.1
 
 slowapi==0.1.9
